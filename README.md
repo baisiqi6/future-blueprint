@@ -1,5 +1,7 @@
 # 未来蓝图畅想
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 对未来 AI Native 公司与 AI+社会的构想与畅想。
 
 ## 文档
@@ -25,3 +27,7 @@
 - 在 Discussions 中展开讨论
 
 每一个不同的视角都可能让这份蓝图更接近真实的未来。
+
+## 许可证
+
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。
